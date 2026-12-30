@@ -163,67 +163,6 @@
    "image": "images/d97e2da3ed8ad013.png"
   }
  ],
- "tournois": [
-  {
-   "nom": "CDL 8",
-   "equipes": [
-    {
-     "nom": "Le Roster de Ryad",
-     "texte": "Stanley · Ryad · Boudss · PsYcHoO",
-     "image": ""
-    },
-    {
-     "nom": "Obsi",
-     "texte": "OniZzuKaa · LMD★Nono シ · 𝙑ᴢɪʀᴋᴀ · vazzzar",
-     "image": ""
-    },
-    {
-     "nom": "OmertaX Bratva",
-     "texte": "GaLa · SkiiZo · Tony · LeChiChe",
-     "image": ""
-    },
-    {
-     "nom": "Omertax_Requiem",
-     "texte": "Kartek91 🇫🇷 · 8Vyrn · ӃℜﾑӃҽҽℵ® · Monkeyzz",
-     "image": ""
-    },
-    {
-     "nom": "Onyxx",
-     "texte": "KING_ · Onyxx | 𝙎𝙞𝙡𝙚𝙣𝙣 · Roz · 𝙉𝙦𝙧𝙖𝙖",
-     "image": ""
-    },
-    {
-     "nom": "1QSPAIN ESPORTS",
-     "texte": "SKTT_Carles · メMSGCanaryメ · Funker · Javivip99",
-     "image": ""
-    },
-    {
-     "nom": "Lykora-Arkane",
-     "texte": "{LYK}Sunforce83 [Modo] · [LYK] SLEKS · WarK · [LYK]CO FONDA-SOSO",
-     "image": ""
-    },
-    {
-     "nom": "SDK-RYZE",
-     "texte": "[SDK  Fondateur]  Razzy · SDK labaskette · SDK_nozogos · Jone1724 SDK",
-     "image": ""
-    },
-    {
-     "nom": "KHZR / KMA",
-     "texte": "Pred · Mercure · Seth · (KHZR)Alpha",
-     "image": ""
-    },
-    {
-     "nom": "MEDUZA REIGN",
-     "texte": "Maazah · Ko_ · Mannequin · LeVrai",
-     "image": ""
-    },
-    {
-     "nom": "XWRS Arcas",
-     "texte": "Le Jocker · TifTouf · M8 RX · WaftTime",
-     "image": ""
-    }
-   ]
-  }
- ],
+ "tournois": [],
  "resultats": []
 }
